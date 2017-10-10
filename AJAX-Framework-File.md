@@ -3,11 +3,11 @@ AJAX Framework File
 
 Methods
 1. bool Send( url,method = "GET" );
- - Sends an AJAX request to the url with the specified method.
- - Returns true if successful, false if not successful.
- - If expecting data from the webpage, use Response() to retrieve.
- - Example: ajax.Send( "http://ayyy.000webhostapp.com/RFTD/Stats?score=5","GET" );
+  * Sends an AJAX request to the url with the specified method.
+  * Returns true if successful, false if not successful.
+  * If expecting data from the webpage, use Response() to retrieve.
+  * Example: ajax.Send( "http://ayyy.000webhostapp.com/RFTD/Stats?score=5","GET" );
 2. String Response();
- - Retrieves the data gotten from a Send() request.
- - Returns the data as a string.
- - Example: player.SetPos( parseInt( ajax.Response() ) );
+  * Retrieves the data gotten from a Send() request.
+  * Returns the data as a string.
+  * Example: player.SetPos( parseInt( ajax.Response() ) );
