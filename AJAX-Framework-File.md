@@ -1,0 +1,2 @@
+AJAX Framework File
+This file facilitates the use of AJAX to send and retrieve information from servers.  An important note is it usually will not work when opened locally(the address starts with C:\ or File:/// usually).
