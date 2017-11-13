@@ -5,6 +5,13 @@ Methods
 - void Init();
   - Initializes screen width and height.
   - Only used by Main.
+- void PlayIntro();
+  - Plays the intro animation, only really occurs for large or invalid image files.
+  - Used only by main.
+- bool Loaded();
+  - Checks if images have loaded.
+  - Returns true if all images are finished loading.
+  - Example: if( gfx.Loaded() ) { pl.Draw(); }
 - int LoadImage( url );
   - Stores an image and returns an id.
   - Used in conjunction with DrawImage.
