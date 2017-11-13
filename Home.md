@@ -2,6 +2,7 @@ Welcome to the JSJ Framework wiki!  Here you will find information on how to use
 
 Framework Files
 * [AJAX](https://github.com/RadiantAesc/JSJ-Framework/wiki/AJAX-Framework-File)
+* [Audio](https://github.com/RadiantAesc/JSJ-Framework/wiki/Audio-Framework-File)
 * [Calc](https://github.com/RadiantAesc/JSJ-Framework/wiki/Calc-Framework-File)
 * [Graphics](https://github.com/RadiantAesc/JSJ-Framework/wiki/Graphics-Framework-File)
 * [Keyboard](https://github.com/RadiantAesc/JSJ-Framework/wiki/Keyboard-Framework-File)
